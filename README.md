@@ -1,5 +1,7 @@
 # 📚 Reading Journal – Database Project
 
+>**Last update:** January 2026  
+
 A database project developed for the **Database Systems** course focused on designing and implementing a relational database to manage a personal reading journal.
 
 The project stores information about books, authors, users, and reading activity, with an emphasis on correct database design and SQL usage.
